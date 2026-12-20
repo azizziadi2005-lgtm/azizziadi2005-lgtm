@@ -4,6 +4,8 @@
 
 **Je recherche un stage PFE en développement full-stack ou en cybersécurité.**
 
+**Contact :** [azizziadi2005@gmail.com](mailto:azizziadi2005@gmail.com)
+
 ## Projets
 
 | Projet | Description | Technologies |
